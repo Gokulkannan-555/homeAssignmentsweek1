@@ -1,0 +1,16 @@
+function checknum(num){
+    if(num>0)
+    {
+        return"  it is a positive number.";
+    }
+    else if(num<0)
+    {
+        return" it is a negative number .";
+    }
+    else{
+        return "the number is neutral.";
+    }
+    let num= 7;
+console.log(checknum(num));
+
+}

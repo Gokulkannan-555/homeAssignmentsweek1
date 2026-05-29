@@ -1,0 +1,29 @@
+function LaunchBrowser(BrowserName){
+     if(BrowserName==='Chrome'){
+          console.log('Welcome, chrome browser is launched');
+     }
+     else{
+          console.log('Its not a chrome browser');
+     }
+}
+
+function RunTests(TestType){
+    switch(TestType){
+       case 'Smoke':
+          console.log('This is smoke testing');
+          break;
+       case 'Sanity':
+          console.log('This is sanity testing');
+          break;
+       case 'Regression': 
+           console.log('This is regression testing');
+           break;
+       default:
+          console.log('Running Smoke tests by default')    
+
+    }
+
+}
+
+LaunchBrowser('Chrome');
+RunTests('Smoke');
